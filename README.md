@@ -23,3 +23,5 @@ I hope this helps you make animations for your own purposes!
 For novelty's sake, I'd highly recommend changing some of the assets to better fit your own style if you do end up using this system yourself, and attribution would be most welcome!
 
 _(ADDITIONAL NOTE - THE LINUX AND WINDOWS VERSIONS HAVE NOT BEEN TESTED AND MAY NOT WORK PROPERLY)_
+
+**Itch.io link:** https://cobalt-dev.itch.io/textanimator
