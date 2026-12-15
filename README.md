@@ -22,7 +22,7 @@ _Note: if you want to have full lines of separation within the text editor, simp
 I hope this helps you make animations for your own purposes!
 For novelty's sake, I'd highly recommend changing some of the assets to better fit your own style if you do end up using this system yourself, and attribution would be most welcome!
 
-**NOTE FOR HACK CLUB REVIEWERS: I made this project over the course of almost 9 hours, as shown in my Hackatime, but did not do so in a Github Repo from the start due to fears of my existing hours being erased. For proof that I was working on this project prior to the creation of this repository, you can check the "Backup" folders within the project files!**
+**NOTE FOR HACK CLUB REVIEWERS: I made this project over the course of almost 9 hours, as shown in my Hackatime, but did not do so in a Github Repo from the start due to fears of my existing hours being erased. For proof that I was working on this project prior to the creation of this repository, you can check the "Backup" folders within the project files, which are some manual backups I took in place of Github commits!**
 
 _(ADDITIONAL NOTE - THE LINUX AND WINDOWS VERSIONS HAVE NOT BEEN TESTED AND MAY NOT WORK PROPERLY)_
 
