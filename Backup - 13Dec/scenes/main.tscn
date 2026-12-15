@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://8i6gm3b453xn"]
+
+[ext_resource type="CodeHighlighter" uid="uid://cvuvcl0ruhl5k" path="res://gdscript_colors.tres" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://bf1xbujhna1st" path="res://scripts/main.gd" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://dej0dcwgep8cx" path="res://assets/MacOSWindow.png" id="2_tefeu"]
+[ext_resource type="FontFile" uid="uid://bd73erq2tfpwk" path="res://assets/Lazyfox.ttf" id="3_jyhfs"]
+[ext_resource type="Script" uid="uid://f1qca6u7tfp0" path="res://scripts/window.gd" id="3_tbgi4"]
+[ext_resource type="Script" uid="uid://cls860qm4v6bq" path="res://scripts/code_edit.gd" id="6_tefeu"]
+[ext_resource type="Script" uid="uid://dpbb6qarauep1" path="res://scripts/name_label.gd" id="7_o6xl0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_o6xl0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tipki"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_85g3d"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_choun"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ya4ey"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_eb6dy"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_trceg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_a8y0u"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jkv2x"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jbj1t"]
+
+[sub_resource type="Theme" id="Theme_tefeu"]
+HScrollBar/styles/grabber = SubResource("StyleBoxEmpty_o6xl0")
+HScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_tipki")
+HScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_85g3d")
+HScrollBar/styles/scroll = SubResource("StyleBoxEmpty_choun")
+HScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_ya4ey")
+VScrollBar/styles/grabber = SubResource("StyleBoxEmpty_eb6dy")
+VScrollBar/styles/grabber_highlight = SubResource("StyleBoxEmpty_trceg")
+VScrollBar/styles/grabber_pressed = SubResource("StyleBoxEmpty_a8y0u")
+VScrollBar/styles/scroll = SubResource("StyleBoxEmpty_jkv2x")
+VScrollBar/styles/scroll_focus = SubResource("StyleBoxEmpty_jbj1t")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6xl0"]
+bg_color = Color(0.09803922, 0.10980392, 0.17254902, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tipki"]
+bg_color = Color(0.09803922, 0.10980392, 0.17254902, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tefeu"]
+
+[node name="main" type="Control" unique_id=646114305]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_sugp2")
+
+[node name="Window" type="NinePatchRect" parent="." unique_id=1988475209]
+layout_mode = 0
+offset_left = -229.0
+offset_top = -119.0
+offset_right = 90.0
+offset_bottom = 104.0
+mouse_filter = 0
+texture = ExtResource("2_tefeu")
+region_rect = Rect2(0, 0, 46, 22)
+patch_margin_left = 40
+patch_margin_top = 16
+patch_margin_right = 4
+patch_margin_bottom = 4
+script = ExtResource("3_tbgi4")
+
+[node name="CodeEdit" type="CodeEdit" parent="." unique_id=30253751]
+custom_minimum_size = Vector2(21, 13)
+layout_mode = 0
+offset_left = -225.0
+offset_top = -103.0
+offset_right = 86.0
+offset_bottom = 100.0
+theme = SubResource("Theme_tefeu")
+theme_override_fonts/font = ExtResource("3_jyhfs")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_o6xl0")
+theme_override_styles/focus = SubResource("StyleBoxFlat_tipki")
+wrap_mode = 1
+syntax_highlighter = ExtResource("1_o5qli")
+script = ExtResource("6_tefeu")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1144114359]
+zoom = Vector2(4, 4)
+
+[node name="NameLabel" type="LineEdit" parent="." unique_id=1465760717]
+layout_mode = 0
+offset_left = -67.0
+offset_top = -120.0
+offset_right = 86.0
+offset_bottom = -100.0
+theme_override_colors/font_color = Color(0.09803922, 0.10980392, 0.17254902, 1)
+theme_override_fonts/font = ExtResource("3_jyhfs")
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxEmpty_tefeu")
+text = "App.dmg"
+alignment = 2
+backspace_deletes_composite_character_enabled = true
+script = ExtResource("7_o6xl0")
