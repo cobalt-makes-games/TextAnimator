@@ -17,6 +17,8 @@ It features a variety of features such as a screenshot taker, customizable setti
 - Change Window Title: Click/Edit current App Name
 - Replace/Import new Image File: Right Click Image
 
+_Note: if you want to have full lines of separation within the text editor, simply add a line of em-dashes (—), and these will connect into a full line when rendered as an animation!_
+
 I hope this helps you make animations for your own purposes!
 For novelty's sake, I'd highly recommend changing some of the assets to better fit your own style if you do end up using this system yourself, and attribution would be most welcome!
 
