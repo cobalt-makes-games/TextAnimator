@@ -27,3 +27,4 @@ For novelty's sake, I'd highly recommend changing some of the assets to better f
 _(ADDITIONAL NOTE - THE LINUX AND WINDOWS VERSIONS HAVE NOT BEEN TESTED AND MAY NOT WORK PROPERLY)_
 
 **Itch.io link:** https://cobalt-dev.itch.io/textanimator
+​**Inspired by @DevPoodle on Youtube!**
